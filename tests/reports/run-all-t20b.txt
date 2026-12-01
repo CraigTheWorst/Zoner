@@ -1,0 +1,670 @@
+=== luac5.1 -p on every add-on Lua file (STATIC, syntax of Lua 5.1)
+checked 9 files
+=== regenerate tests/harness/widget_api.lua from the API documentation (STATIC)
+Generated Lua load/schema assertions PASS
+Generated tests/harness/widget_api.lua: 642 docs, 81 widget types, 735 globals, 262 namespaces, 1816 events; self-tests PASS
+=== author unit tests (tests/unit, NOT trusted as QA evidence, run for completeness)
+PASS  schema defaults match CONTRACT
+PASS  schema ranges match CONTRACT
+PASS  Validate clamps, rejects and never throws
+PASS  Validate rejects secret values
+PASS  init: fresh install creates defaults and reports first run
+PASS  init: corrupt ZonerDB is repaired field by field
+PASS  init: non-table saved variables are replaced
+PASS  init: visited is rebuilt when corrupt and junk entries are dropped
+PASS  init: visited growth is bounded on load and by TrimVisited
+PASS  init: lastActiveMode follows a non-disabled mode
+PASS  Set/Get validate, clamp and fire callbacks only on change
+PASS  a failing callback goes to the error handler and does not block others
+PASS  SetMode keeps lastActiveMode; ToggleEnabled round-trips
+PASS  RestoreDefaults restores settings only and says so
+PASS  ResetVisits clears history, session and cooldowns and reports the count
+PASS  Print adds the prefix and only formats when given arguments
+PASS  Preview bypasses Rules, flags the payload and respects disabled mode
+PASS  Zone.Classify: every pvpType, nil and empty
+PASS  Zone.Classify: friendly/hostile with and without a faction name
+PASS  Zone.Classify: localised GlobalStrings, bad templates, secrets
+PASS  Zone.ValidLevels: zero, reversed, nil, huge, fractional, secret
+PASS  Zone.IsDanger uses the documented gap
+PASS  Zone.Get: full info, keys and level handling
+PASS  Zone.Get: missing or hostile data never errors
+PASS  Rules is pure: loads and runs with no client globals
+PASS  Rules.Key: zone and subzone keys
+PASS  Rules.Decide: disabled and no-info
+PASS  Rules.Decide: subzones
+PASS  Rules.Decide: each suppression reason, on and off
+PASS  Rules.Decide/Commit: frequency always, session, character
+PASS  Rules: a suppressed announcement never burns a first visit
+PASS  Rules.Decide: cooldown
+PASS  Rules.Decide: precedence follows the contract order
+PASS  Events: registers the contract events and runs before-Announcer without errors
+PASS  Events: nothing happens before ADDON_LOADED
+PASS  Events: first-run welcome is printed once at login
+PASS  Events: login announces once after the debounce
+PASS  Events: a burst of events produces one announcement for the settled zone
+PASS  Events: same zone is deduplicated whatever the event name
+PASS  Events: subzone announcements follow the setting and the settled subzone
+PASS  Events: cooldown drops a quick return, a later return is announced
+PASS  Events: frequency character persists across a simulated relog
+PASS  Events: /reload records the zone without announcing
+PASS  Events: empty zone text retries once, then gives up silently
+PASS  Events: leaving the world and disabling cancel pending work
+PASS  Events: suppression drops announcements without burning visits
+PASS  Events: combat start hides an announcement in flight only when suppressing
+PASS  Events: relayout on scale/size events and layout setting changes
+PASS  Events: native zone text hook is flag-gated and reversible
+PASS  Events: the native subzone banner stays unless Zoner shows something beside it (A1)
+PASS  Events: the native hook is installed at ADDON_LOADED, not at PLAYER_LOGIN (A17)
+PASS  Events: leaving the world hides a card on screen instantly (A2)
+PASS  Events: the launcher closes the game's panel with SettingsPanel:Close, out of combat only (A3)
+PASS  Events: subzone noise never overwrites the last meaningful decision (A5)
+PASS  Preview: the explicit one says so while announcements are off, the live one stays quiet (A4)
+PASS  Core: the media path is built from the folder the add-on loaded from (A9)
+PASS  Events: settings launcher registers through the public Settings API
+PASS  Slash.Parse
+PASS  Slash: registers /zoner and /zn (only when nobody else claims /zn)
+PASS  Slash: help text matches DESIGN section 9 exactly
+PASS  Slash: unknown command text and escaping
+PASS  Slash: settings, toggle, minimal, cinematic, preview
+PASS  Slash: reset needs an explicit confirm
+PASS  Slash: status reports what the add-on sees and the last decision
+PASS  Locale: fallbacks, Fmt and level text
+PASS  no accidental globals: loading every file writes only the documented ones
+PASS  Options: nothing is built at load time (memory)
+PASS  Options: first Open builds the window once
+PASS  Options: rows, kinds, labels, tooltips and slider ranges match DESIGN 8.1-8.3
+PASS  Options: every row maps to a schema key and every schema key has a row
+PASS  Options: window chrome and geometry follow DESIGN 8
+PASS  Options: the version comes from the toc, with a guard
+PASS  Options: own font objects, never below 10 and never Blizzard's
+PASS  Options: the fonts come from Design.StandardFont, including its fallback (A10)
+PASS  Options: the header mark is drawn from the folder the add-on loaded from (A9)
+PASS  Options: hairlines are snapped to whole physical pixels
+PASS  Options: Open places the window at -0.30 W, left of centre, for the default position
+PASS  Options: the window does not cover a typical name at 1920x1080 for any horizontal position
+PASS  Options: the window opens on the side away from the announcement
+PASS  Options: the window stays fully on the screen at small and large resolutions
+PASS  Options: on a small screen the window sits flush with the edge, the least it can cover
+PASS  Options: a long name is covered less than before (356 at 1080p)
+PASS  Options: placement is recomputed on every Open from the current position
+PASS  Options: the open window changes side when Horizontal position crosses the middle
+PASS  Options: following keeps the window on the screen and does not replay the arrival
+PASS  Options: other settings do not move the window
+PASS  Options: Restore defaults moves the open window back to the side for posX 0
+PASS  Options: after a manual drag the window no longer follows Horizontal position
+PASS  Options: hiding clears the drag, so the next Open places the window again and it follows again
+PASS  Options: a closed window is not moved by posX changes and nothing is left on OnUpdate
+PASS  Options: posX changes before the window was ever built do nothing
+PASS  Options: the window has a white 0.035 to black 0.16 vertical wash inside the border
+PASS  Options: the gradient colours come from CreateColor when the client has it
+PASS  Options: a gradient the client refuses falls back to the solid average
+PASS  Options: a 1 px white 0.08 highlight sits just under the gold top line
+PASS  Options: the title bar starts 2 px below the top, ending 40 px down
+PASS  Options: a hovered tab turns white and goes back to muted on leave
+PASS  Options: a hover left over a closing window does not stick
+PASS  Options: one accent underline slides to the chosen tab and drops its OnUpdate
+PASS  Options: choosing another tab mid-slide continues from where the underline is
+PASS  Options: closing mid-slide leaves the underline under the active tab and no OnUpdate
+PASS  Options: slider values use the muted 11 px font and keep the muted colour
+PASS  Options: button text is one line that cannot wrap
+PASS  Options: nothing leaves an OnUpdate installed when the window is idle
+PASS  Options: Open, Close and Toggle are idempotent
+PASS  Options: ESC (Hide on the frame) closes it
+PASS  Options: arrival is a 0.14 s alpha tween that removes its OnUpdate
+PASS  Options: toggles write booleans and show the stored value
+PASS  Options: sliders snap to the schema step, clamp, and format
+PASS  Options: a slider refresh does not write back
+PASS  Options: cycles move forward on left click, backward on right click, and wrap
+PASS  Options: Emblem is greyed while Decorative elements is off
+PASS  Options: three rapid Look changes replay the preview once, 0.5 s after the last
+PASS  Options: a later change keeps postponing; only the newest timer fires
+PASS  Options: Timing changes preview, Behaviour changes do not, nor do no-op changes
+PASS  Options: switching to Disabled does not preview; other mode changes do
+PASS  Options: the debounced live preview is silent, the Preview button is not
+PASS  Options: the Preview button replays at once and cancels a pending replay
+PASS  Options: Preview works from every tab (it is a footer button, not a row)
+PASS  Options: Restore defaults needs a second click inside 4 s
+PASS  Options: an unconfirmed Restore defaults reverts after 4 s and changes nothing
+PASS  Options: a stale timer cannot revert a newer confirm state
+PASS  Options: the footer and the Reset row are one action with one confirm state
+PASS  Options: Reset zone history confirms, forgets, and is independent of Restore defaults
+PASS  Options: closing the window disarms a pending confirmation
+PASS  Options: a button border tweens to the accent on hover and back
+PASS  Options: an open window follows external setting changes
+PASS  Options: a window reopened after changes while closed shows current values
+PASS  Options: tooltip appears after 0.3 s on ANCHOR_RIGHT with a white title and muted wrapped body
+PASS  Options: leaving before 0.3 s shows nothing, and a stale hover cannot show an old row
+PASS  Options: a control inside a row reports the hover to its row
+PASS  Options: closing the window removes its tooltip
+PASS  Options: a tooltip that is not ours is left alone
+PASS  Options: tabs show one page at a time with an accent underline
+PASS  Options: rows are 30 px apart and every page fits or scrolls inside its clamp
+PASS  Options: loading and using the window creates no globals
+PASS  Options: Events launcher calls an Options.Open that exists
+PASS  Announcer.Timeline: cinematic defaults match DESIGN 7.1 (0.92 s, 4.42 s, 5.62 s)
+PASS  Announcer.Timeline: hold, fade-out and arm retraction
+PASS  Announcer.Timeline: other fade-in, duration and fade-out values
+PASS  Announcer.Timeline: minimal is alpha only and about 3.3 s (DESIGN 7.2)
+PASS  Announcer.Timeline B1: the minimal name is fully visible mid-hold at the defaults
+PASS  Announcer.Timeline: cinematic subzone is 7.1 at 0.75 x with a 6 ru drift and no extra rows
+PASS  Announcer.Timeline: pure, reuses one table, never allocates
+PASS  Announcer.ComputeMetrics: 1080p reference sizes (DESIGN 5.1)
+PASS  Announcer.ComputeMetrics: ru at 1440p, 4K, ultrawide and UI scale 0.64
+PASS  Announcer.ComputeMetrics: scale, text size, clamps and the one-pixel shadow floor
+PASS  Announcer.ComputeMetrics: minimal and subzone variants (DESIGN 5.2, 5.3)
+PASS  Announcer.FitName: shrink to the 0.60 floor, then wrap, never truncate
+PASS  Announcer.ChooseFont: Latin locales use our faces, others and odd glyphs use the client font
+PASS  Announcer.GetTheme: palette floats per territory (DESIGN 4)
+PASS  Show builds one non-interactive LOW frame with the four DESIGN lines
+PASS  Show: faces, flags, colours and shadows per line (DESIGN 3, 4)
+PASS  Show: shadow offset never thinner than one physical pixel
+PASS  Show: stack order and spacing follow DESIGN 5.1 numerically
+PASS  Show: divider length rule, arm geometry and shadow clones (DESIGN 4, 5.1)
+PASS  Show: arms are drawn outward by cropping, not stretching (DESIGN 7.1)
+PASS  Show: every territory picks its theme, emblem and divider tint
+PASS  Show: missing data omits the line and closes the stack, no placeholders
+PASS  Show: settings switch lines and decoration off (showTerritory/Levels/Danger/Decor/Emblem)
+PASS  Show: minimal and subzone variants (DESIGN 5.2, 5.3)
+PASS  Show: a wrapped name is measured with GetWrappedWidth, an unwrapped one is not (A11)
+PASS  Show: art and fonts come from the folder the add-on loaded from (A9)
+PASS  Show: long names shrink to the 0.60 floor, then wrap, and are never truncated
+PASS  Show: SetFont refusing a face falls back to STANDARD_TEXT_FONT with the same size and flags
+PASS  Show: position, opacity and scale come from the settings
+PASS  Show: layout is proportional at 1440p and at UI scale 0.64
+PASS  Driver: one OnUpdate, removed when the timeline ends
+PASS  Driver: total run time is 5.62 s at the defaults, 3.34 s in minimal
+PASS  Driver: a long frame cannot skip the fade-in
+PASS  Hide(true) is immediate; Hide(false) fades over 0.15 s
+PASS  A new Show dips the old one over 0.25 s and then plays; the last payload wins
+PASS  Hide cancels a pending replacement; Show during a hide-fade replays after it
+PASS  Repeated Show never allocates frames, fontstrings or textures
+PASS  Relayout re-applies settings during a show without restarting it
+PASS  Preview payloads render in the last active mode, even while disabled
+PASS  Announcer.Timeline B1: minimal holds the name at full alpha until the fade-out
+PASS  Driver B1: the minimal name is on screen at 1.5 s and 2.5 s, and the run is about 3.34 s
+PASS  Announcer.Inspect: nil before the first Show, then the frame, parts and elements
+PASS  Show M1: the name stays at least 2.2 x "Welcome to" for long and wrapped names
+PASS  Show M1: the Welcome floor still holds when the name is at its own floor
+PASS  Show N1: every line under the name follows the fitted name, name : next-largest line >= 2.2, floors hold
+PASS  Design.LineHeight N1: the share, the floors and the cap, and 0 where the variant lacks the line
+PASS  Announcer.ComputeMetrics M2: the name is the same share of the screen at 720p, 1080p, 1440p, 4K and UI scale 0.64
+PASS  Announcer.ComputeMetrics M2: floors stay absolute, caps follow ru only above 1080p
+PASS  Design m1: the rule gap is small in every variant that has a rule
+PASS  Show m2: the divider arms keep the 32:1 texture aspect for every name and variant
+PASS  Show m2: an arm wider than 32 x its cap is clamped, never stretched
+PASS  Design.ArmSize: native aspect, cap and one-pixel hairline
+PASS  Show m3: the whole stack stays on screen at posY +45 and -45 with the danger line shown
+PASS  Show m3: a position that already fits is left alone
+PASS  Show m3: wide names stay inside the screen at posX extremes
+PASS  Show m3: a stack taller than the screen is centred
+PASS  Relayout keeps the stack clamped after a settings change
+PASS  Show n2: the danger glyph is centred on the text's cap height
+PASS  Driver n3: a replacing announcement returns with Welcome to and the name together after the dip
+PASS  Driver n3: the replacing timeline start is per variant
+PASS  Announcer and Design write no globals, load nothing at file scope and touch no Blizzard frame
+
+198 passed, 0 failed
+=== harness self-test (proves the strictness rules fire)
+PASS  undocumented widget method raises
+PASS  method documented for another widget type raises
+PASS  undocumented event raises
+PASS  UnregisterEvent and UnregisterAllEvents always raise
+PASS  undocumented and unmodelled namespace functions raise
+PASS  documented but unmodelled global function raises, unknown global reads nil
+PASS  secure templates and unmodelled templates are refused
+PASS  protected-annotated method on a protected frame raises; on an own frame it is counted
+PASS  secret values raise on every use and report their real type
+PASS  SavedVariables round trip rejects functions, cycles and NaN
+PASS  clock and timers are deterministic and ordered
+PASS  a Lua error in a timer callback surfaces and is recorded
+PASS  the handler error path is recorded when the add-on reports through geterrorhandler
+PASS  OnUpdate only runs on visible frames and idle() detects leftovers
+
+harness self-test: 14 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s10_zone_flow.lua (AUTOMATED)
+PASS  initial login announces the settled zone exactly once
+PASS  PEW after /reload does not announce, the next real zone does
+PASS  reload with no zone text ever: nothing is announced for the reload itself, the next real zone announces
+PASS  zone transitions announce each new zone in order
+PASS  repeated visits: cooldown blocks a quick return, a later return shows
+PASS  cooldown boundary is strict: 29.99 s blocks, 30.01 s shows (full path)
+PASS  cooldown boundary on the pure rule: exactly 30 s shows, 29.999 blocks, negative never blocks
+PASS  cooldown 0 disables the anti-spam rule end to end
+PASS  frequency session: second visit blocked, new session announces again
+PASS  frequency character: persisted through a saved-variables round trip
+PASS  frequency character is per character: a second character sees everything again
+PASS  switching frequency later sees an honest history
+PASS  rapid transitions inside one debounce window: exactly one evaluation of the final zone
+PASS  a burst keeps rescheduling: nothing is evaluated until it settles
+PASS  flapping A,B,A inside the debounce window is no change at all
+PASS  flapping A,B,A slower than the debounce: the return is held by the cooldown
+PASS  PLAYER_LEAVING_WORLD cancels the pending evaluation
+PASS  empty zone text retries once, then gives up silently (no polling)
+PASS  zone text that appears during the single retry is announced
+PASS  event names do not decide: ZONE_CHANGED_INDOORS in the same zone is silent
+PASS  events before ADDON_LOADED are ignored without error
+
+s10 zone flow: 21 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s20_modes_suppression.lua (AUTOMATED)
+PASS  cinematic draws Welcome to, name, territory and level lines
+PASS  minimal draws the name and territory only, no Welcome to
+PASS  minimal is shorter than cinematic (timeline length)
+PASS  duration, fadeIn and fadeOut settings change the announcement length
+PASS  mode disabled: nothing announces, reason is disabled
+PASS  disabling mid-announcement hides it at once and leaves no OnUpdate
+PASS  disabling inside the debounce never draws a card (the evaluation, if it runs, says disabled)
+PASS  toggle via ns.ToggleEnabled round-trips through lastActiveMode
+PASS  slash paths: toggle, minimal, cinematic keep lastActiveMode
+PASS  mode set directly to disabled then enabled through Set restores the right mode
+PASS  lastActiveMode survives a save/reload and toggle uses it
+PASS  a disabled-at-login add-on stays silent and re-enabling needs no reload
+PASS  suppression combat: on blocks, off allows
+PASS  suppression combat via UnitAffectingCombat: on blocks, off allows
+PASS  suppression raid: on blocks, off allows
+PASS  suppression dungeon: on blocks, off allows
+PASS  suppression battleground via C_PvP.IsBattleground: on blocks, off allows
+PASS  suppression battleground via instance type pvp: on blocks, off allows
+PASS  suppression arena via C_PvP.IsArena: on blocks, off allows
+PASS  suppression arena via instance type arena: on blocks, off allows
+PASS  each suppression toggle is independent of the others
+PASS  combined suppression reports the first rule in contract order
+PASS  unknown instance types (scenario, neutral) are not suppressed
+PASS  no backlog: a suppressed arrival is dropped and nothing replays when suppression ends
+PASS  no backlog for instance suppression either
+PASS  entering combat hides an announcement in flight (Hide(false)), only when combat suppression is on
+PASS  a suppressed visit does not burn the first-visit record
+PASS  subzones off by default: a subzone change is evaluated but not shown
+PASS  subzones on: a subzone change shows the subzone name, once, with its own history
+PASS  subzones respect frequency and cooldown on their own keys
+PASS  a subzone entered together with a new zone announces the zone only
+
+s20 modes and suppression: 31 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s30_missing_data.lua (AUTOMATED)
+PASS  missing zone info: empty zone text announces nothing and raises nothing
+PASS  missing zone info: whitespace zone text announces nothing and raises nothing
+PASS  missing zone info: nil zone text announces nothing and raises nothing
+PASS  a secret zone text is treated as missing
+PASS  a secret subzone text is ignored, the zone still announces
+PASS  GetZonePVPInfo returning nothing: neutral visuals, no territory line
+PASS  GetZonePVPInfo raising an error degrades to neutral
+PASS  C_PvP and C_Map entirely absent still announce the name
+PASS  levels nothing returned: no level line, no danger
+PASS  levels zeros: no level line, no danger
+PASS  levels reversed: no level line, no danger
+PASS  levels negative: no level line, no danger
+PASS  levels fractional: no level line, no danger
+PASS  levels huge: no level line, no danger
+PASS  levels strings: no level line, no danger
+PASS  levels only pet levels: no level line, no danger
+PASS  levels one value only: no level line, no danger
+PASS  levels NaN: no level line, no danger
+PASS  levels that are secret values are rejected without being compared
+PASS  a secret map id is ignored (no levels), a nil map id too
+PASS  valid levels are shown, singular range for equal levels
+PASS  pet levels never leak into the player range
+PASS  danger: only when the minimum level is 5 or more above the player
+PASS  danger needs a valid player level: -1, 0, nil, secret are all not dangerous
+PASS  danger line draws only with showDanger on
+PASS  showTerritory and showLevels toggles hide their lines
+PASS  classify enUS: sanctuary / nil
+PASS  classify enUS: contested / nil
+PASS  classify enUS: arena / nil
+PASS  classify enUS: combat / nil
+PASS  classify enUS: friendly / Alliance
+PASS  classify enUS: hostile / Horde
+PASS  classify enUS: friendly / Horde
+PASS  classify enUS: hostile / Alliance
+PASS  classify enUS: friendly / Gilnean Resistance
+PASS  classify enUS: friendly / nil
+PASS  classify enUS: hostile / 
+PASS  classify enUS: unknown-type / Alliance
+PASS  classify enUS:  / nil
+PASS  classify enUS: sanctuary / Horde
+PASS  classify with non-string / secret inputs
+PASS  non-English client strings: owners are matched on the localized faction name
+PASS  non-English level template is used for the level line
+PASS  GlobalStrings nil: English fallbacks from Locale.lua keep working
+PASS  GlobalStrings of the wrong type or format are tolerated
+PASS  a faction name the territory line cannot format never raises
+PASS  territory theme and emblem follow classification (alliance/horde/sanctuary)
+
+s30 missing data and territory: 47 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s40_savedvars_settings_slash.lua (AUTOMATED)
+PASS  nothing touches the saved globals at file load, only at ADDON_LOADED
+PASS  first run prints the welcome line once, at PLAYER_LOGIN, never again
+PASS  persistent settings survive a save/reload cycle (every setting key)
+PASS  the saved globals survive the strict serialiser (no functions, cycles, NaN)
+PASS  corrupt ZonerDB (a string) loads, repairs and still announces
+PASS  corrupt ZonerDB (a number) loads, repairs and still announces
+PASS  corrupt ZonerDB (true) loads, repairs and still announces
+PASS  corrupt ZonerDB (empty table) loads, repairs and still announces
+PASS  corrupt ZonerDB (settings is a string) loads, repairs and still announces
+PASS  corrupt ZonerDB (settings is a number) loads, repairs and still announces
+PASS  corrupt ZonerDB (wrong types everywhere) loads, repairs and still announces
+PASS  corrupt ZonerDB (unknown enum values) loads, repairs and still announces
+PASS  corrupt ZonerDB (out of range numbers) loads, repairs and still announces
+PASS  corrupt ZonerDB (NaN and infinity) loads, repairs and still announces
+PASS  corrupt ZonerDB (unknown keys) loads, repairs and still announces
+PASS  corrupt ZonerDB (old flat layout without settings table) loads, repairs and still announces
+PASS  corrupt ZonerDB (schema 0) loads, repairs and still announces
+PASS  repair keeps the valid parts of a partly valid ZonerDB
+PASS  corrupt ZonerCharDB (a string) is rebuilt to string -> true only
+PASS  corrupt ZonerCharDB (a number) is rebuilt to string -> true only
+PASS  corrupt ZonerCharDB (empty table) is rebuilt to string -> true only
+PASS  corrupt ZonerCharDB (visited is a string) is rebuilt to string -> true only
+PASS  corrupt ZonerCharDB (visited has junk entries) is rebuilt to string -> true only
+PASS  corrupt ZonerCharDB (visited nested tables) is rebuilt to string -> true only
+PASS  a corrupt visited set larger than the cap is bounded on load
+PASS  the visited set stays bounded while visiting past the cap
+PASS  preview bypasses cooldown and frequency and flags the payload
+PASS  preview while disabled says so and renders in the last active mode
+PASS  preview with no zone text uses the built-in sample name
+PASS  preview does not record a visit
+PASS  Restore defaults resets settings, keeps visit history, prints once
+PASS  Reset zone history: instruction first, `reset confirm` clears history, session and cooldowns
+PASS  settings window opens and closes cleanly, repeatedly, leaving no OnUpdate
+PASS  every control in the window writes its setting (toggle, cycle, slider)
+PASS  window buttons: Preview shows, Restore defaults needs a second click
+PASS  window forget-visits button needs two clicks, clears the history
+PASS  an armed confirm button disarms by itself after its timeout
+PASS  changing settings while the window is open refreshes without error
+PASS  Settings launcher registers a canvas category; its button opens the window and closes the game panel
+PASS  the add-on works with no Settings API and no SettingsPanel
+PASS  slash: bare command opens the settings window
+PASS  slash: help lists every command in aligned columns
+PASS  slash: status prints two lines with zone, territory, levels, danger, decision, mode
+PASS  slash: status with no zone data prints n/a values and does not raise
+PASS  slash: unknown, mixed-case, padded and escape-bearing input
+PASS  slash: /zn alias exists unless another add-on claims /zn under any key
+
+s40 saved variables, settings, slash: 46 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s50_hooks_hygiene.lua (AUTOMATED)
+PASS  native hook: installed exactly once per frame, recorded as ok
+PASS  native hook hides Blizzard's zone banner while enabled; the subzone banner only when Zoner replaces it
+PASS  native hook leaves the banner alone when the mode is disabled, and again after re-enabling
+PASS  native hook respects the hideNativeZoneText option, reversibly
+PASS  native hook tolerates missing frames (one or both)
+PASS  native hook never unregisters anything and never replaces Blizzard functions
+PASS  Announcer never enables mouse or keyboard on any of its frames
+PASS  no add-on frame other than the settings window takes keyboard focus
+PASS  OnUpdate lifecycle: installed while animating, removed by the end of the timeline
+PASS  OnUpdate is removed after Hide(true), Hide(false), replace, preview and disable
+PASS  a hidden announcement never leaves the frame shown or an OnUpdate behind after combat start
+PASS  long idle with no events schedules nothing (no polling)
+PASS  registered events are exactly the contract set
+PASS  only one add-on frame has an OnEvent script
+PASS  no global leaks after load, boot, a full session and the settings window
+PASS  the files write nothing to _G at load time except the whitelist
+PASS  global reads of nonexistent globals are limited to the guarded optional ones
+PASS  UI_SCALE_CHANGED and DISPLAY_SIZE_CHANGED relayout a live announcement without error
+PASS  a failing settings listener reaches the error handler but does not break Set
+PASS  garbage arguments to the public API never raise
+
+s50 hooks, input, hygiene: 20 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s60_layout_matrix.lua (AUTOMATED)
+PASS  layout fits the screen and is anchored by percent: units768 1280x720 ui0.64
+PASS  text stays legible in physical pixels: units768 1280x720 ui0.64
+PASS  layout fits the screen and is anchored by percent: units768 1280x720 ui1.00
+PASS  text stays legible in physical pixels: units768 1280x720 ui1.00
+PASS  layout fits the screen and is anchored by percent: units768 1280x720 ui1.20
+PASS  text stays legible in physical pixels: units768 1280x720 ui1.20
+PASS  layout fits the screen and is anchored by percent: units768 1920x1080 ui0.64
+PASS  text stays legible in physical pixels: units768 1920x1080 ui0.64
+PASS  layout fits the screen and is anchored by percent: units768 1920x1080 ui1.00
+PASS  text stays legible in physical pixels: units768 1920x1080 ui1.00
+PASS  layout fits the screen and is anchored by percent: units768 1920x1080 ui1.20
+PASS  text stays legible in physical pixels: units768 1920x1080 ui1.20
+PASS  layout fits the screen and is anchored by percent: units768 2560x1440 ui0.64
+PASS  text stays legible in physical pixels: units768 2560x1440 ui0.64
+PASS  layout fits the screen and is anchored by percent: units768 2560x1440 ui1.00
+PASS  text stays legible in physical pixels: units768 2560x1440 ui1.00
+PASS  layout fits the screen and is anchored by percent: units768 2560x1440 ui1.20
+PASS  text stays legible in physical pixels: units768 2560x1440 ui1.20
+PASS  layout fits the screen and is anchored by percent: units768 3840x2160 ui0.64
+PASS  text stays legible in physical pixels: units768 3840x2160 ui0.64
+PASS  layout fits the screen and is anchored by percent: units768 3840x2160 ui1.00
+PASS  text stays legible in physical pixels: units768 3840x2160 ui1.00
+PASS  layout fits the screen and is anchored by percent: units768 3840x2160 ui1.20
+PASS  text stays legible in physical pixels: units768 3840x2160 ui1.20
+PASS  layout fits the screen and is anchored by percent: units768 3440x1440 ui0.64
+PASS  text stays legible in physical pixels: units768 3440x1440 ui0.64
+PASS  layout fits the screen and is anchored by percent: units768 3440x1440 ui1.00
+PASS  text stays legible in physical pixels: units768 3440x1440 ui1.00
+PASS  layout fits the screen and is anchored by percent: units768 3440x1440 ui1.20
+PASS  text stays legible in physical pixels: units768 3440x1440 ui1.20
+PASS  layout fits the screen and is anchored by percent: pixel 1280x720 ui0.64
+PASS  text stays legible in physical pixels: pixel 1280x720 ui0.64
+PASS  layout fits the screen and is anchored by percent: pixel 1280x720 ui1.00
+PASS  text stays legible in physical pixels: pixel 1280x720 ui1.00
+PASS  layout fits the screen and is anchored by percent: pixel 1280x720 ui1.20
+PASS  text stays legible in physical pixels: pixel 1280x720 ui1.20
+PASS  layout fits the screen and is anchored by percent: pixel 1920x1080 ui0.64
+PASS  text stays legible in physical pixels: pixel 1920x1080 ui0.64
+PASS  layout fits the screen and is anchored by percent: pixel 1920x1080 ui1.00
+PASS  text stays legible in physical pixels: pixel 1920x1080 ui1.00
+PASS  layout fits the screen and is anchored by percent: pixel 1920x1080 ui1.20
+PASS  text stays legible in physical pixels: pixel 1920x1080 ui1.20
+PASS  layout fits the screen and is anchored by percent: pixel 2560x1440 ui0.64
+PASS  text stays legible in physical pixels: pixel 2560x1440 ui0.64
+PASS  layout fits the screen and is anchored by percent: pixel 2560x1440 ui1.00
+PASS  text stays legible in physical pixels: pixel 2560x1440 ui1.00
+PASS  layout fits the screen and is anchored by percent: pixel 2560x1440 ui1.20
+PASS  text stays legible in physical pixels: pixel 2560x1440 ui1.20
+PASS  layout fits the screen and is anchored by percent: pixel 3840x2160 ui0.64
+PASS  text stays legible in physical pixels: pixel 3840x2160 ui0.64
+PASS  layout fits the screen and is anchored by percent: pixel 3840x2160 ui1.00
+PASS  text stays legible in physical pixels: pixel 3840x2160 ui1.00
+PASS  layout fits the screen and is anchored by percent: pixel 3840x2160 ui1.20
+PASS  text stays legible in physical pixels: pixel 3840x2160 ui1.20
+PASS  layout fits the screen and is anchored by percent: pixel 3440x1440 ui0.64
+PASS  text stays legible in physical pixels: pixel 3440x1440 ui0.64
+PASS  layout fits the screen and is anchored by percent: pixel 3440x1440 ui1.00
+PASS  text stays legible in physical pixels: pixel 3440x1440 ui1.00
+PASS  layout fits the screen and is anchored by percent: pixel 3440x1440 ui1.20
+PASS  text stays legible in physical pixels: pixel 3440x1440 ui1.20
+PASS  proportional sizing: name height relative to the screen is constant wherever no clamp applies
+PASS  units768 model: layout in UI units is identical across resolutions of one aspect ratio
+PASS  overall scale and text size settings scale the composition proportionally
+PASS  screen position percent maps to UIParent fractions; extremes are only clamped towards the centre
+PASS  changing resolution and UI scale mid-session relayouts to the same result as a fresh start
+PASS  relayout during an announcement picks up a new screen immediately
+PASS  a very long name shrinks or wraps instead of overflowing, at every resolution
+
+s60 layout matrix: 67 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s70_requirements_extra.lua (AUTOMATED)
+PASS  F2: no solid-colour panel and no backdrop on the announcement; textures are shipped .tga files
+PASS  F3: the name fades in smoothly, holds at full opacity and fades out smoothly, then hides
+PASS  F4: every font and media file the add-on draws exists, every font has a licence file
+PASS  F6: territory palettes are distinct hue classes and the danger colour stays separate
+PASS  F16: every user-facing setting has a control in the settings window
+PASS  F20/T3: no Baggler reference, no dependencies, no embedded libraries
+PASS  C1: no network, automation, protected or dynamic-code API appears in the add-on code
+PASS  C1: only layout/appearance methods ever hit protected-annotated widget calls, never on a protected frame
+
+s70 requirement extras and static compliance: 8 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s80_regressions.lua (AUTOMATED)
+PASS  D1: every boolean setting stored as false is still false after a reload, defaults included
+PASS  D1: a corrupt stored value still falls back to the default, a stored true stays true
+PASS  N1: after a reload whose retry found no zone text, the next zone announces
+PASS  N1: a reload that does find its zone stays silent for that zone only
+PASS  N1: zone text that appears only on the retry is still the silent post-reload evaluation
+PASS  N3: resetting one zone says 'zone', resetting none or several says 'zones'
+PASS  N4: Design falls back to the literal font path unless STANDARD_TEXT_FONT is a non-empty string
+PASS  N4: the settings window fonts use the fallback unless STANDARD_TEXT_FONT is a non-empty string
+PASS  native hook: an error raised by Hide never propagates out of the OnShow hook
+PASS  native hook: Hide is still not attempted while the option is off or the mode is disabled
+PASS  reset history tooltip copy is defined in Locale (the window text is checked against DESIGN 8.2 by the unit tests)
+
+s80 regressions: 11 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s90_qa_lead.lua (AUTOMATED)
+PASS  QA: assertion helpers reject type collisions and NaN
+PASS  QA: exact global whitelist rejects prefixed leaks
+PASS  QA: gradient and texture arguments cannot silently disappear
+PASS  QA: 60 events in 0.1 seconds evaluate only the last zone
+PASS  QA: subzone flapping back to the settled name is silent
+PASS  QA: suppression expiry at debounce tests both tie orders
+PASS  QA: switching always to session retains visits and reset clears them
+PASS  QA: restore defaults while open restores every setting and preserves history
+PASS  QA: toggling off during dip cancels replacement and reenable uses next arrival
+PASS  QA: Hide(false) during dip never resurrects pending payload
+PASS  QA: opacity and scale extremes apply at full hold
+PASS  QA: two characters share changed account settings but isolated saved history
+PASS  QA: apostrophes accents and long names survive drawing and saving verbatim
+PASS  QA: nil territory payload draws name without inventing a label
+PASS  QA: relayout storm allocates no widgets and does not restart lifetime
+PASS  QA: PEW before own ADDON_LOADED does nothing then next PEW works
+PASS  QA: LeavingWorld during empty-zone retry cancels all later work
+PASS  QA: minimal name is actually opaque during hold, not merely shown
+
+s90 independent QA lead: 18 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s90_wave4.lua (AUTOMATED)
+PASS  A1: a same-zone subzone step with subzones off keeps Blizzard's subzone banner
+PASS  A1: a zone entry hides both native banners with subzones off
+PASS  A1: with subzones on, both native banners are hidden for a subzone step
+PASS  A1: option off or Zoner disabled leaves both banners, even for a zone entry
+PASS  A17: both frames are hooked at ADDON_LOADED, once, and PLAYER_LOGIN adds nothing
+PASS  A2: leaving the world hides the card at once and leaves no OnUpdate behind
+PASS  A4: five live previews while disabled print no chat line, the slash preview prints one
+PASS  A5: walking through subzones with subzones off does not replace the reason in /zoner status
+
+s90 fix wave 4: 8 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s95_independent_findings.lua (AUTOMATED)
+PASS  native: a same-zone subzone step keeps Blizzard's banner, a later zone entry clears it (real ZoneText.lua)
+PASS  native: Zoner disabled or the option off leaves a visible subzone banner alone on a zone entry
+PASS  native: settling an approved zone entry hides a subzone banner still on screen (safety net)
+PASS  native: a zone entry Rules does not approve leaves a visible subzone banner to the hooks only
+PASS  onStart: disabling during the dip commits nothing, and the zone is announced on return
+PASS  onStart: Hide(true) during the dip commits nothing
+PASS  onStart: leaving the world during the dip commits nothing
+PASS  onStart: starting combat during the dip commits nothing
+PASS  onStart: a payload replaced during the dip never commits; only the last one does
+PASS  onStart: a normal replacement commits exactly once, when it starts
+PASS  onStart: with the Announcer idle the visit is recorded as the card starts
+PASS  preview: cycling the mode to Disabled cancels the pending live preview
+PASS  preview: /zoner toggle with the window open cancels the pending live preview
+PASS  preview: a timer that fires after the mode became disabled does nothing
+PASS  preview: the explicit preview still works while disabled
+PASS  preview: changing a look setting while enabled still previews once
+PASS  gradient: the window wash has a solid colour texture set before SetGradient
+PASS  gradient: the harness records a gradient set on a texture without a base
+PASS  harness: SetPoint accepts the nine anchor points and rejects anything else
+PASS  harness: SetAllPoints still works
+
+s95 independent findings (fix wave 5): 20 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s96_adversarial.lua (AUTOMATED)
+PASS  announcer: random Show/Hide/Relayout/settings/preview walks keep the state machine consistent (150 seeds)
+PASS  announcer: the last payload handed over (nothing after it) starts exactly once, whatever came before (200 seeds)
+PASS  announcer: Show during the dip during a ramp - only the last payload starts, replaced ones never commit
+PASS  announcer: Hide(false), Show, Hide(true) ends idle, the queued payload never starts and nothing leaks
+PASS  announcer: a Show during the short hide ramp starts exactly once, after the ramp
+PASS  announcer: a second Hide(false) during the hide ramp changes nothing, Hide(true) in idle is harmless
+PASS  announcer: Relayout in every state (before the first Show, play, dip, hide ramp, idle) raises nothing
+PASS  announcer: scale, opacity, position and text size changed in each phase take effect on what is drawn
+PASS  announcer: fadeIn / fadeOut / duration extremes in every variant finish on schedule with valid alpha
+PASS  announcer: a payload.onStart that raises, re-enters Show, or hides leaves a consistent state
+PASS  announcer: a payload without a drawable name is refused and does not disturb the card in flight
+PASS  announcer: preview over a real card, and two previews in a row, queue behind the dip like any card
+PASS  announcer: nonsense values written into the saved file are repaired before the Announcer ever sees them
+PASS  events: a PLAYER_ENTERING_WORLD storm inside the debounce makes exactly one decision
+PASS  events: a zone event during an empty-zone retry wins; the stale retry stays silent
+PASS  events: a retry that finds no zone text gives up silently and the next real zone is announced
+PASS  events: PLAYER_LEAVING_WORLD inside the debounce cancels the evaluation and leaves nothing queued
+PASS  events: combat starting inside the debounce drops the zone; combat that ends inside it does not
+PASS  events: combat starting while a card plays hides it within the short ramp, unless suppressCombat is off
+PASS  events: frequency changed between Decide and start does not stop the start from recording the visit everywhere
+PASS  events: zone and subzone events interleaved never leave a stuck card, a stale timer or a wrong key
+PASS  events: Restore defaults while a card is queued does not lose or duplicate the queued card
+PASS  events: ResetVisits while a card is queued - the card that starts after the reset is recorded after it
+PASS  events: mode toggled off and on again slower than the debounce behaves like any other change
+PASS  events: every settled event with the mode disabled records the zone, so enabling later does not replay it
+PASS  core: saved-data repair of strings-as-numbers, nested extras, huge arrays and an over-cap history
+PASS  core: Set and Validate refuse nil, tables, NaN and secrets, and clamp infinities
+PASS  core: a listener that calls ns.Set re-entrantly ends on the last value written, with no error
+PASS  core: a failing listener is reported and does not stop the others or the write
+PASS  core: Restore defaults with the window open and a card playing repaints the card and the window, leaves history
+PASS  rules: Decide is total over odd inputs (no info, no key, unknown kind, empty env, negative clock)
+PASS  options: open, close and re-open during the arrival tween leave alpha 1 and no OnUpdate behind
+PASS  options: switching tabs during the underline glide, then hiding, lands on the active tab with no tween left
+PASS  options: a tooltip that is showing or pending when the window hides is gone and does not come back
+PASS  options: both confirm buttons arm, disarm on timeout, on close and after performing, across Restore defaults
+PASS  options: the window follows Horizontal position until it is dragged, and a close forgets the drag
+PASS  options: Escape (UISpecialFrames) closes the window, in combat too, and it opens again in combat
+PASS  options: slider handlers survive NaN, infinities and absurd positions, ending inside the schema range
+PASS  options: the live preview waits out its debounce, once, and a toggle of the checkbox rows needs no preview limbo
+PASS  slash: every command, odd spacing and long arguments in uninitialised, disabled, combat and window-open states raise nothing
+PASS  slash: reset confirm twice forgets once, then reports an honest zero; an unknown word is echoed with pipes doubled
+PASS  slash: status stays well-formed when the client reports nothing, and with a zone name full of format characters
+PASS  native: Zoner enabled mid-banner lets the banner already on screen fade, and hides the next zone entry's
+PASS  native: while the game is toasting, Blizzard shows nothing and Zoner still draws its card
+PASS  native: an empty zone text leaves the subzone line to Blizzard, announces nothing, and recovers when text returns
+PASS  native: indoors events with a subzone change in the same zone keep Blizzard's subzone line
+PASS  native: Hide raising on either banner, or GetZoneText raising, never reaches the error handler
+PASS  native: when the first HookScript raises nothing is installed, the status says so and no banner is touched
+PASS  native: missing banner frames mean no hook, no error, and the card still plays
+
+s96 adversarial state-sequence probes (T22): 49 passed, 0 failed, 0 pending
+=== scenario tests/scenarios/s97_wave6.lua (AUTOMATED)
+PASS  F-01: Westfall, into Duskwood, back to Westfall inside the dip: no Duskwood card, Duskwood not visited
+PASS  F-01: a same-zone subzone event that Rules drops (subzones off) keeps the queued zone card
+PASS  F-01: DropQueued keeps the card that is on screen and does nothing when nothing is queued
+PASS  F-02: off and on inside the 0.2 s debounce still announces the zone
+PASS  F-02: the next subzone step after such a toggle is a subzone entry, not a zone entry
+PASS  F-02: switching off still clears the screen at once and the evaluation that follows is dropped as disabled
+PASS  F-02: PLAYER_LEAVING_WORLD still cancels the pending evaluation
+PASS  F-03: a preview inside the dip leaves the zone visited and the cooldown started
+PASS  F-03: Show answers false for a preview while a real card is queued, true for a real one
+PASS  F-03: a preview over a playing real card still dips it and plays, and a later preview replaces a queued preview
+PASS  F-04: a second HookScript that raises leaves nothing hidden and the status unavailable
+PASS  F-04: both hooks installed: status ok and the zone banner is hidden
+PASS  F-05: /zoner minimal inside the dip plays the queued card minimal
+PASS  F-05: cinematic inside the dip plays the queued card cinematic
+PASS  F-05: disabled inside the dip uses the last active mode, and a mode change while a card plays does not redraw it
+PASS  F-06: NaN written into any live number does not raise in Show or Relayout
+PASS  F-06: a wrong type or an out-of-range live number is replaced by the default or clamped
+PASS  F-07: a listener that sets the same key again leaves later listeners on the stored value
+PASS  F-07: a failing listener goes to the error handler, later listeners and nested events still run, delivery recovers
+PASS  F-07: events with several arguments and nil holes arrive intact, and Fire from outside a listener is still synchronous
+PASS  F-08: every command except help prints one not-ready line and changes nothing
+PASS  F-08: help works before init, and everything works after it
+PASS  F-09: CONTRACT states the payload rule and lists the test and tooling seams, which exist
+PASS  F-09: a payload mutated after Show does not change what is drawn
+PASS  F-09: onStart runs once on the copied payload, and DropQueued works on the copy
+PASS  F-10: border width in UI units follows a UI scale change while the window is open
+PASS  F-10: Resnap before the window was ever built does nothing and does not raise
+PASS  EXTRA 1: a preview waiting out its debounce is cancelled when the window closes
+PASS  EXTRA 1: with the window kept open the same change still previews once
+PASS  EXTRA 2: no add-on file names Baggler, comments included
+
+s97 fix wave 6 (T24): 30 passed, 0 failed, 0 pending
+=== static API audit (STATIC)
+Generated tests/reports/api-audit.md: 9 Lua files, 547 occurrences, {'ASSUMED': 24, 'DOCUMENTED': 361, 'LUA-STDLIB': 151, 'UNVERIFIED-STRING': 11}; scanner self-tests PASS
+=== performance measurements (AUTOMATED, HARNESS-ONLY)
+memory: load all TOC files + boot + first announcement                                   289.32 KB
+memory: heap growth across 1000 announcements                                             24.79 KB
+memory: growth per announcement                                                           25.38 bytes
+OnUpdate scripts installed after the 1000th timeline                                       0.00 count
+cpu: Zone.Get()                                                                            0.35 us/call
+cpu: Rules.Decide()                                                                        0.03 us/call
+cpu: Announcer.Timeline() (cinematic, mid-hold)                                            0.11 us/call
+cpu: Announcer.Show() from idle (full cinematic layout) + Hide(true)                      13.35 us/call
+cpu: one settled evaluation (event, debounce timer, Zone.Get, Rules, Show)                 9.07 us/call
+alloc: OnUpdate during fade-in (frames 5..35)                                              8.80 bytes/frame
+alloc: OnUpdate in steady-state hold                                                       0.00 bytes/frame
+alloc: OnUpdate during fade-out                                                            7.87 bytes/frame
+count: registered events (all frames)                                                     10.00 events
+count: add-on-owned widgets after boot+announce (no settings window)                      18.00 objects
+count: OnUpdate installs over the whole run (1100 announcements)                       22771.00 installs
+count: OnUpdate scripts installed now (idle)                                               0.00 count
+count: pending timers now (idle)                                                           0.00 timers
+count: HookScript hooks installed                                                          2.00 hooks
+count: add-on-owned widgets with the settings window built                               378.00 objects
+count: OnUpdate scripts installed after closing the window                                 0.00 count
+perf: all budgets met
+=== randomised soak / fuzz (AUTOMATED, HARNESS-ONLY)
+fuzz: seeds 1..150, 37650 actions executed, 0 failing seeds
+activity proof (final client per seed only): 765 OnUpdate installs (includes settings tweens), 761 chat lines, 57450 objects
+=== native-banner differential fuzz (AUTOMATED, HARNESS-ONLY, real Blizzard Lua)
+native fuzz: seeds 1..150, 45000 invariant checks (18640 isolated A==native comparisons), 0 failing seeds
+
+=== SUMMARY: 588 tests passed, 0 failed, 0 pending (harness tests + scenarios + author unit tests)
+ALL STEPS PASSED

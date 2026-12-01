@@ -1,0 +1,29 @@
+Zoner — All Rights Reserved
+Copyright (c) 2026 Craig.
+
+For the original Zoner project material covered by this copyright notice
+(the add-on's Lua and TOC files, its original graphics in Media/, its
+documentation and its build and test tooling), permission is granted to
+download, install, and use Zoner free of charge for personal gameplay,
+including keeping a personal backup.
+
+No general license to redistribute, publish, sublicense, sell, modify, or
+distribute modified versions of that original material is granted. Any such
+permission must be obtained separately from the applicable rights holder.
+
+The fonts in Fonts/ are not covered by the paragraphs above. They are
+licensed under the SIL Open Font License, Version 1.1, and are shipped
+unmodified with their licence texts:
+  Fonts/Cinzel-Bold.ttf, Fonts/Cinzel-Regular.ttf   see Fonts/OFL-Cinzel.txt
+                                                    and Fonts/FONTLOG-Cinzel.txt
+  Fonts/IMFeENit28P.ttf (IM FELL English Italic)    see Fonts/OFL-IMFellEnglish.txt
+
+These terms do not override or restrict rights granted under third-party
+licenses, rights in Blizzard's game/API materials, or rights that applicable
+law does not permit the copyright holder to restrict. Any third-party material
+remains subject to its own applicable terms and required notices.
+
+Zoner is supplied as is, without warranty to the extent permitted by law.
+
+Third-party names and trademarks, including World of Warcraft and Blizzard
+Entertainment, belong to their respective owners.

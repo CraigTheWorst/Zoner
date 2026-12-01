@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: |cffF0C966Zoner|r
+## Notes: A cinematic zone-entry announcement for World of Warcraft Forever.
+## Author: Craig
+## Version: 1.0.0
+## SavedVariables: ZonerDB
+## SavedVariablesPerCharacter: ZonerCharDB
+## IconTexture: Interface\AddOns\Zoner\Media\zoner-icon.tga
+## Category: Map
+
+Locale.lua
+Core.lua
+Design.lua
+Zone.lua
+Rules.lua
+Announcer.lua
+Options.lua
+Events.lua
+Slash.lua

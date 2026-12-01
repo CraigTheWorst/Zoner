@@ -1,0 +1,2226 @@
+{
+  "01-cinematic-alliance": {
+    "armAspect": 1.0,
+    "armWidth": 300.6218,
+    "fontRatio": 2.235294117647059,
+    "inkRatio": 2.307909604519774,
+    "lines": {
+      "level": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 26,
+        "text": "Level 1\u201310"
+      },
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 76,
+        "text": "Elwynn Forest"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 30,
+        "text": "Alliance Territory"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 34,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.07037037037037037,
+    "nameInk": 55.556,
+    "nameLines": 1,
+    "nameSize": 76,
+    "nameWidth": 615.676,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 21.1612,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 29.332959999999993,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 17.710000000000022,
+          "to": "territory"
+        },
+        {
+          "from": "territory",
+          "gap": 21.55200000000002,
+          "to": "level"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 52.77719999999999,
+          "name": "welcome",
+          "top": 76.8492
+        },
+        {
+          "bottom": -23.940000000000005,
+          "name": "name",
+          "top": 31.615999999999993
+        },
+        {
+          "bottom": -109.27296,
+          "name": "centre",
+          "top": -53.27296
+        },
+        {
+          "bottom": -148.97296,
+          "name": "territory",
+          "top": -126.98296000000002
+        },
+        {
+          "bottom": -189.45296000000002,
+          "name": "level",
+          "top": -170.52496000000002
+        }
+      ]
+    },
+    "territory": "alliance",
+    "territoryLabel": "Alliance Territory"
+  },
+  "02-cinematic-horde": {
+    "armAspect": 1.0,
+    "armWidth": 242,
+    "fontRatio": 2.235294117647059,
+    "inkRatio": 2.251080093054171,
+    "lines": {
+      "level": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 26,
+        "text": "Level 1\u201310"
+      },
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 76,
+        "text": "Durotar"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 30,
+        "text": "Horde Territory"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 34,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.07037037037037037,
+    "nameInk": 54.188,
+    "nameLines": 1,
+    "nameSize": 76,
+    "nameWidth": 363.204,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 22.529199999999996,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 29.332959999999993,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 17.710000000000022,
+          "to": "territory"
+        },
+        {
+          "from": "territory",
+          "gap": 21.55200000000002,
+          "to": "level"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 52.77719999999999,
+          "name": "welcome",
+          "top": 76.8492
+        },
+        {
+          "bottom": -23.940000000000005,
+          "name": "name",
+          "top": 30.247999999999998
+        },
+        {
+          "bottom": -109.27296,
+          "name": "centre",
+          "top": -53.27296
+        },
+        {
+          "bottom": -148.97296,
+          "name": "territory",
+          "top": -126.98296000000002
+        },
+        {
+          "bottom": -189.45296000000002,
+          "name": "level",
+          "top": -170.52496000000002
+        }
+      ]
+    },
+    "territory": "horde",
+    "territoryLabel": "Horde Territory"
+  },
+  "03-cinematic-contested": {
+    "armAspect": 1.0,
+    "armWidth": 384,
+    "fontRatio": 2.235294117647059,
+    "inkRatio": 2.307909604519774,
+    "lines": {
+      "level": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 26,
+        "text": "Level 20\u201330"
+      },
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 76,
+        "text": "Hillsbrad Foothills"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 30,
+        "text": "Contested Territory"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 34,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.07037037037037037,
+    "nameInk": 55.556,
+    "nameLines": 1,
+    "nameSize": 76,
+    "nameWidth": 848.616,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 21.1612,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 29.332959999999993,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 17.710000000000022,
+          "to": "territory"
+        },
+        {
+          "from": "territory",
+          "gap": 21.52600000000001,
+          "to": "level"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 52.77719999999999,
+          "name": "welcome",
+          "top": 76.8492
+        },
+        {
+          "bottom": -23.940000000000005,
+          "name": "name",
+          "top": 31.615999999999993
+        },
+        {
+          "bottom": -109.27296,
+          "name": "centre",
+          "top": -53.27296
+        },
+        {
+          "bottom": -148.97296,
+          "name": "territory",
+          "top": -126.98296000000002
+        },
+        {
+          "bottom": -190.25896,
+          "name": "level",
+          "top": -170.49896
+        }
+      ]
+    },
+    "territory": "contested",
+    "territoryLabel": "Contested Territory"
+  },
+  "04-cinematic-sanctuary": {
+    "armAspect": 1.0,
+    "armWidth": 313.2454,
+    "fontRatio": 2.235294117647059,
+    "inkRatio": 2.298438019275507,
+    "lines": {
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 76,
+        "text": "Shattrath City"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 30,
+        "text": "Sanctuary"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 34,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.07037037037037037,
+    "nameInk": 55.328,
+    "nameLines": 1,
+    "nameSize": 76,
+    "nameWidth": 638.628,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 21.465199999999996,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 29.256959999999992,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 17.860000000000014,
+          "to": "territory"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 52.77719999999999,
+          "name": "welcome",
+          "top": 76.8492
+        },
+        {
+          "bottom": -24.016000000000005,
+          "name": "name",
+          "top": 31.311999999999998
+        },
+        {
+          "bottom": -109.27296,
+          "name": "centre",
+          "top": -53.27296
+        },
+        {
+          "bottom": -148.97296,
+          "name": "territory",
+          "top": -127.13296000000001
+        }
+      ]
+    },
+    "territory": "sanctuary",
+    "territoryLabel": "Sanctuary"
+  },
+  "05-cinematic-neutral": {
+    "armAspect": 1.0,
+    "armWidth": 242,
+    "fontRatio": 2.235294117647059,
+    "inkRatio": 2.251080093054171,
+    "lines": {
+      "level": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 26,
+        "text": "Level 10\u201320"
+      },
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 76,
+        "text": "Ratchet"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 34,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.07037037037037037,
+    "nameInk": 54.188,
+    "nameLines": 1,
+    "nameSize": 76,
+    "nameWidth": 342.076,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 22.529199999999996,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 29.332959999999993,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 16.812000000000026,
+          "to": "level"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 52.77719999999999,
+          "name": "welcome",
+          "top": 76.8492
+        },
+        {
+          "bottom": -23.940000000000005,
+          "name": "name",
+          "top": 30.247999999999998
+        },
+        {
+          "bottom": -109.27296,
+          "name": "centre",
+          "top": -53.27296
+        },
+        {
+          "bottom": -145.01296000000002,
+          "name": "level",
+          "top": -126.08496000000002
+        }
+      ]
+    },
+    "territory": "neutral",
+    "territoryLabel": null
+  },
+  "06-cinematic-ffa": {
+    "armAspect": 0.9999999954732824,
+    "armWidth": 353.457,
+    "fontRatio": 2.235294117647059,
+    "inkRatio": 2.317381189764041,
+    "lines": {
+      "level": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 26,
+        "text": "Level 1\u201360"
+      },
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 76,
+        "text": "Gurubashi Arena"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 30,
+        "text": "Free-For-All Territory"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 34,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.07037037037037037,
+    "nameInk": 55.784,
+    "nameLines": 1,
+    "nameSize": 76,
+    "nameWidth": 711.74,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 21.0092,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 29.256959999999992,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 17.710000000000022,
+          "to": "territory"
+        },
+        {
+          "from": "territory",
+          "gap": 21.03200000000001,
+          "to": "level"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 52.77719999999999,
+          "name": "welcome",
+          "top": 76.8492
+        },
+        {
+          "bottom": -24.016000000000005,
+          "name": "name",
+          "top": 31.767999999999994
+        },
+        {
+          "bottom": -109.27296,
+          "name": "centre",
+          "top": -53.27296
+        },
+        {
+          "bottom": -148.97296,
+          "name": "territory",
+          "top": -126.98296000000002
+        },
+        {
+          "bottom": -189.47896,
+          "name": "level",
+          "top": -170.00496
+        }
+      ]
+    },
+    "territory": "ffa",
+    "territoryLabel": "Free-For-All Territory"
+  },
+  "07-cinematic-alliance-danger": {
+    "armAspect": 1.0,
+    "armWidth": 300.6218,
+    "fontRatio": 2.235294117647059,
+    "inkRatio": 2.307909604519774,
+    "lines": {
+      "danger": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 24,
+        "text": "Dangerous for your level"
+      },
+      "level": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 26,
+        "text": "Level 40\u201350"
+      },
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 76,
+        "text": "Elwynn Forest"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 30,
+        "text": "Alliance Territory"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 34,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.07037037037037037,
+    "nameInk": 55.556,
+    "nameLines": 1,
+    "nameSize": 76,
+    "nameWidth": 615.676,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 21.1612,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 29.332959999999993,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 17.710000000000022,
+          "to": "territory"
+        },
+        {
+          "from": "territory",
+          "gap": 21.162000000000006,
+          "to": "level"
+        },
+        {
+          "from": "level",
+          "gap": 23.385999999999996,
+          "to": "danger"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 52.77719999999999,
+          "name": "welcome",
+          "top": 76.8492
+        },
+        {
+          "bottom": -23.940000000000005,
+          "name": "name",
+          "top": 31.615999999999993
+        },
+        {
+          "bottom": -109.27296,
+          "name": "centre",
+          "top": -53.27296
+        },
+        {
+          "bottom": -148.97296,
+          "name": "territory",
+          "top": -126.98296000000002
+        },
+        {
+          "bottom": -189.99896,
+          "name": "level",
+          "top": -170.13496
+        },
+        {
+          "bottom": -230.52096000000003,
+          "name": "danger",
+          "top": -213.38496
+        }
+      ]
+    },
+    "territory": "alliance",
+    "territoryLabel": "Alliance Territory"
+  },
+  "07b-cinematic-horde-danger": {
+    "armAspect": 1.0,
+    "armWidth": 242,
+    "fontRatio": 2.235294117647059,
+    "inkRatio": 2.251080093054171,
+    "lines": {
+      "danger": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 24,
+        "text": "Dangerous for your level"
+      },
+      "level": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 26,
+        "text": "Level 40\u201350"
+      },
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 76,
+        "text": "Durotar"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 30,
+        "text": "Horde Territory"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 34,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.07037037037037037,
+    "nameInk": 54.188,
+    "nameLines": 1,
+    "nameSize": 76,
+    "nameWidth": 363.204,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 22.529199999999996,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 29.332959999999993,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 17.710000000000022,
+          "to": "territory"
+        },
+        {
+          "from": "territory",
+          "gap": 21.162000000000006,
+          "to": "level"
+        },
+        {
+          "from": "level",
+          "gap": 23.385999999999996,
+          "to": "danger"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 52.77719999999999,
+          "name": "welcome",
+          "top": 76.8492
+        },
+        {
+          "bottom": -23.940000000000005,
+          "name": "name",
+          "top": 30.247999999999998
+        },
+        {
+          "bottom": -109.27296,
+          "name": "centre",
+          "top": -53.27296
+        },
+        {
+          "bottom": -148.97296,
+          "name": "territory",
+          "top": -126.98296000000002
+        },
+        {
+          "bottom": -189.99896,
+          "name": "level",
+          "top": -170.13496
+        },
+        {
+          "bottom": -230.52096000000003,
+          "name": "danger",
+          "top": -213.38496
+        }
+      ]
+    },
+    "territory": "horde",
+    "territoryLabel": "Horde Territory"
+  },
+  "08-minimal": {
+    "armAspect": 1.0,
+    "armWidth": 103.808,
+    "fontRatio": 1.8333333333333333,
+    "inkRatio": 1.8358344702137337,
+    "lines": {
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 44,
+        "text": "Loch Modan"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 24,
+        "text": "Alliance Territory"
+      }
+    },
+    "nameFraction": 0.040740740740740744,
+    "nameInk": 32.296,
+    "nameLines": 1,
+    "nameSize": 44,
+    "nameWidth": 306.24,
+    "nextLine": "territory",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "name",
+          "gap": 16.67423999999999,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 14.168000000000013,
+          "to": "territory"
+        }
+      ],
+      "items": [
+        {
+          "bottom": -14.168000000000005,
+          "name": "name",
+          "top": 18.127999999999997
+        },
+        {
+          "bottom": -42.84224,
+          "name": "centre",
+          "top": -30.842239999999997
+        },
+        {
+          "bottom": -74.60224000000001,
+          "name": "territory",
+          "top": -57.01024000000001
+        }
+      ]
+    },
+    "territory": "alliance",
+    "territoryLabel": "Alliance Territory"
+  },
+  "09-subzone-cinematic": {
+    "armAspect": 1.0,
+    "armWidth": 108,
+    "lines": {
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 50,
+        "text": "Goldshire"
+      }
+    },
+    "nameFraction": 0.046296296296296294,
+    "nameInk": 36.4,
+    "nameLines": 1,
+    "nameSize": 50,
+    "nameWidth": 285.7,
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "name",
+          "gap": 19.248000000000008,
+          "to": "centre"
+        }
+      ],
+      "items": [
+        {
+          "bottom": -15.799999999999994,
+          "name": "name",
+          "top": 20.60000000000001
+        },
+        {
+          "bottom": -51.048,
+          "name": "centre",
+          "top": -35.048
+        }
+      ]
+    },
+    "territory": "alliance",
+    "territoryLabel": "Alliance Territory"
+  },
+  "10-subzone-minimal": {
+    "lines": {
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 36,
+        "text": "Goldshire"
+      }
+    },
+    "nameFraction": 0.03333333333333333,
+    "nameInk": 26.208,
+    "nameLines": 1,
+    "nameSize": 36,
+    "nameWidth": 205.704,
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [],
+      "items": [
+        {
+          "bottom": -11.376000000000003,
+          "name": "name",
+          "top": 14.831999999999997
+        }
+      ]
+    },
+    "territory": "alliance",
+    "territoryLabel": "Alliance Territory"
+  },
+  "11-long-name-26-chars": {
+    "armAspect": 1.0,
+    "armWidth": 384,
+    "fontRatio": 2.235294122117117,
+    "inkRatio": 2.3300099747491982,
+    "lines": {
+      "level": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 24.1514711,
+        "text": "Level 55\u201360"
+      },
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 70.5966078,
+        "text": "Blackrock Mountain Foundry"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 27.867082,
+        "text": "Contested Territory"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 31.5826929,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.06536722944444444,
+    "nameInk": 52.100296556400004,
+    "nameLines": 1,
+    "nameSize": 70.5966078,
+    "nameWidth": 1190.39987,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 19.6567065657,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 26.753279931199998,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 17.161839773999986,
+          "to": "territory"
+        },
+        {
+          "from": "territory",
+          "gap": 19.821096326200006,
+          "to": "level"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 49.0248902533,
+          "name": "welcome",
+          "top": 71.3854368265
+        },
+        {
+          "bottom": -22.7321128688,
+          "name": "name",
+          "top": 29.368183687600002
+        },
+        {
+          "bottom": -105.4853928,
+          "name": "centre",
+          "top": -49.4853928
+        },
+        {
+          "bottom": -143.07380368,
+          "name": "territory",
+          "top": -122.64723257399999
+        },
+        {
+          "bottom": -181.4673812821,
+          "name": "level",
+          "top": -162.8949000062
+        }
+      ]
+    },
+    "territory": "contested",
+    "territoryLabel": "Contested Territory"
+  },
+  "12-long-name-shrink": {
+    "armAspect": 1.0,
+    "armWidth": 384,
+    "fontRatio": 2.23529411719677,
+    "inkRatio": 2.3142239942164298,
+    "lines": {
+      "level": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 19.9794979,
+        "text": "Level 20\u201330"
+      },
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 58.4016092,
+        "text": "The Forgotten Reaches of Ashenvale"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 23.0532668,
+        "text": "Contested Territory"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 26.1270357,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.05407556407407408,
+    "nameInk": 42.8083795436,
+    "nameLines": 1,
+    "nameSize": 58.4016092,
+    "nameWidth": 1190.39981,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 16.144312304100005,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 22.540672601200004,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 15.924689967600003,
+          "to": "territory"
+        },
+        {
+          "from": "territory",
+          "gap": 17.467762819900003,
+          "to": "level"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 40.556178848900004,
+          "name": "welcome",
+          "top": 59.0541201245
+        },
+        {
+          "bottom": -18.396512998800002,
+          "name": "name",
+          "top": 24.4118665448
+        },
+        {
+          "bottom": -96.9371856,
+          "name": "centre",
+          "top": -40.93718560000001
+        },
+        {
+          "bottom": -129.759920132,
+          "name": "territory",
+          "top": -112.86187556760001
+        },
+        {
+          "bottom": -162.4121013559,
+          "name": "level",
+          "top": -147.2276829519
+        }
+      ]
+    },
+    "territory": "contested",
+    "territoryLabel": "Contested Territory"
+  },
+  "13-long-name-wrap": {
+    "armAspect": 1.0,
+    "armWidth": 384,
+    "fontRatio": 2.235294117647059,
+    "inkRatio": 2.330009970089731,
+    "lines": {
+      "level": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 15.6,
+        "text": "Level 50\u201360"
+      },
+      "name": {
+        "face": "Cinzel-Bold.ttf",
+        "size": 45.6,
+        "text": "The Sunken Temple of the Forgotten Zoners and Lost Pilgrims"
+      },
+      "territory": {
+        "face": "Cinzel-Regular.ttf",
+        "size": 18,
+        "text": "Horde Territory"
+      },
+      "welcome": {
+        "face": "IMFeENit28P.ttf",
+        "size": 20.4,
+        "text": "Welcome to"
+      }
+    },
+    "nameFraction": 0.042222222222222223,
+    "nameInk": 33.652800000000006,
+    "nameLines": 2,
+    "nameSize": 45.6,
+    "nameWidth": 1120.3464,
+    "nextLine": "welcome",
+    "screen": [
+      1920,
+      1080,
+      1080
+    ],
+    "stack": {
+      "gaps": [
+        {
+          "from": "welcome",
+          "gap": 6.732240000000004,
+          "to": "name"
+        },
+        {
+          "from": "name",
+          "gap": 18.509952,
+          "to": "centre"
+        },
+        {
+          "from": "centre",
+          "gap": 14.626000000000005,
+          "to": "territory"
+        },
+        {
+          "from": "territory",
+          "gap": 14.2192,
+          "to": "level"
+        }
+      ],
+      "items": [
+        {
+          "bottom": 55.341840000000005,
+          "name": "welcome",
+          "top": 69.78504000000001
+        },
+        {
+          "bottom": -44.232,
+          "name": "name",
+          "top": 48.6096
+        },
+        {
+          "bottom": -118.741952,
+          "name": "centre",
+          "top": -62.741952
+        },
+        {
+          "bottom": -146.56195200000002,
+          "name": "territory",
+          "top": -133.367952
+        },
+        {
+          "bottom": -172.77755200000001,
+          "name": "level",
+          "top": -160.78115200000002
+        }
+      ]
+    },
+    "territory": "horde",
+    "territoryLabel": "Horde Territory"
+  },
+  "14-resolution-scale-proof": {
+    "reference_fraction": 0.07037037037037037,
+    "rows": [
+      {
+        "fontRatio": 2.23529411583045,
+        "fraction": 0.07037037041666666,
+        "ink": 37.0373333577,
+        "label": "1280x720, UI scale 1.00",
+        "namePx": 50.6666667,
+        "nameUnits": 50.6666667,
+        "phys_h": 720,
+        "ratioToReference": 1.0000000006578946,
+        "rendered": true,
+        "ui": [
+          1280,
+          720
+        ],
+        "welcomeUnits": 22.6666667
+      },
+      {
+        "fontRatio": 2.235294117647059,
+        "fraction": 0.07037037037037037,
+        "ink": 55.556,
+        "label": "1920x1080, UI scale 1.00 (reference)",
+        "namePx": 76.0,
+        "nameUnits": 76,
+        "phys_h": 1080,
+        "ratioToReference": 1.0,
+        "rendered": true,
+        "ui": [
+          1920,
+          1080
+        ],
+        "welcomeUnits": 34
+      },
+      {
+        "fontRatio": 2.235294111937716,
+        "fraction": 0.07037037013888889,
+        "ink": 74.074666423,
+        "label": "2560x1440, UI scale 1.00",
+        "namePx": 101.33333299999998,
+        "nameUnits": 101.333333,
+        "phys_h": 1440,
+        "ratioToReference": 0.9999999967105262,
+        "rendered": true,
+        "ui": [
+          2560,
+          1440
+        ],
+        "welcomeUnits": 45.3333333
+      },
+      {
+        "fontRatio": 2.235294117647059,
+        "fraction": 0.07037037037037037,
+        "ink": 111.112,
+        "label": "3840x2160, UI scale 1.00",
+        "namePx": 152.0,
+        "nameUnits": 152,
+        "phys_h": 2160,
+        "ratioToReference": 1.0,
+        "rendered": true,
+        "ui": [
+          3840,
+          2160
+        ],
+        "welcomeUnits": 68
+      },
+      {
+        "fontRatio": 2.235294117647059,
+        "fraction": 0.07037037037037037,
+        "ink": 55.556,
+        "label": "1920x1080, UI scale 0.64",
+        "namePx": 76.0,
+        "nameUnits": 118.75,
+        "phys_h": 1080,
+        "ratioToReference": 1.0,
+        "rendered": true,
+        "ui": [
+          3000,
+          1687.5
+        ],
+        "welcomeUnits": 53.125
+      },
+      {
+        "fontRatio": 2.235294117647059,
+        "fraction": 0.07037037037037037,
+        "ink": 111.112,
+        "label": "3840x2160, UI scale 0.64",
+        "namePx": 152.0,
+        "nameUnits": 237.5,
+        "phys_h": 2160,
+        "ratioToReference": 1.0,
+        "rendered": false,
+        "ui": [
+          6000,
+          3375
+        ],
+        "welcomeUnits": 106.25
+      },
+      {
+        "fontRatio": 2.2352941139930795,
+        "fraction": 0.07037037022222223,
+        "ink": 74.07466651072,
+        "label": "2560x1440, UI scale 0.64",
+        "namePx": 101.33333312,
+        "nameUnits": 158.333333,
+        "phys_h": 1440,
+        "ratioToReference": 0.9999999978947368,
+        "rendered": false,
+        "ui": [
+          4000,
+          2250
+        ],
+        "welcomeUnits": 70.8333333
+      },
+      {
+        "fontRatio": 2.235294117647059,
+        "fraction": 0.07037037037037037,
+        "ink": 222.224,
+        "label": "7680x4320, UI scale 1.00",
+        "namePx": 304.0,
+        "nameUnits": 304,
+        "phys_h": 4320,
+        "ratioToReference": 1.0,
+        "rendered": false,
+        "ui": [
+          7680,
+          4320
+        ],
+        "welcomeUnits": 136
+      }
+    ]
+  },
+  "16-filmstrip-cinematic": {
+    "holdStart": 4.42,
+    "samples": [
+      {
+        "arms": {
+          "alpha": 0,
+          "progress": 0,
+          "yOffset": 0
+        },
+        "centre": {
+          "alpha": 0,
+          "progress": 0,
+          "yOffset": 0
+        },
+        "danger": {
+          "alpha": 0,
+          "progress": 0,
+          "yOffset": 0
+        },
+        "level": {
+          "alpha": 0,
+          "progress": 0,
+          "yOffset": -6
+        },
+        "name": {
+          "alpha": 0.271,
+          "progress": 0.271,
+          "yOffset": -7.29
+        },
+        "t": 0.2,
+        "territory": {
+          "alpha": 0,
+          "progress": 0,
+          "yOffset": -6
+        },
+        "welcome": {
+          "alpha": 0.578125,
+          "progress": 0.578125,
+          "yOffset": -2.53125
+        }
+      },
+      {
+        "arms": {
+          "alpha": 0.725375,
+          "progress": 0.438484375,
+          "yOffset": 0
+        },
+        "centre": {
+          "alpha": 0.644603588,
+          "progress": 0.644603588,
+          "yOffset": 0
+        },
+        "danger": {
+          "alpha": 0,
+          "progress": 0,
+          "yOffset": 0
+        },
+        "level": {
+          "alpha": 0,
+          "progress": 0,
+          "yOffset": -6
+        },
+        "name": {
+          "alpha": 0.855296875,
+          "progress": 0.855296875,
+          "yOffset": -1.44703125
+        },
+        "t": 0.5,
+        "territory": {
+          "alpha": 0,
+          "progress": 0,
+          "yOffset": -6
+        },
+        "welcome": {
+          "alpha": 0.947265625,
+          "progress": 0.947265625,
+          "yOffset": -0.31640625
+        }
+      },
+      {
+        "arms": {
+          "alpha": 1,
+          "progress": 0.965671875,
+          "yOffset": 0
+        },
+        "centre": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "danger": {
+          "alpha": 0.0908508301,
+          "progress": 0.0908508301,
+          "yOffset": 0
+        },
+        "level": {
+          "alpha": 0.523162842,
+          "progress": 0.523162842,
+          "yOffset": -2.86102295
+        },
+        "name": {
+          "alpha": 0.999984375,
+          "progress": 0.999984375,
+          "yOffset": -0.00015625
+        },
+        "t": 0.9,
+        "territory": {
+          "alpha": 0.790679932,
+          "progress": 0.790679932,
+          "yOffset": -1.25592041
+        },
+        "welcome": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        }
+      },
+      {
+        "arms": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "centre": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "danger": {
+          "alpha": 0.999969482,
+          "progress": 0.999969482,
+          "yOffset": 0
+        },
+        "level": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "t": 1.5,
+        "territory": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "welcome": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        }
+      },
+      {
+        "arms": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "centre": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "danger": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "level": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "t": 4.4,
+        "territory": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "welcome": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        }
+      },
+      {
+        "arms": {
+          "alpha": 0.526167978,
+          "progress": 0.670810388,
+          "yOffset": 0
+        },
+        "centre": {
+          "alpha": 0.526167978,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "danger": {
+          "alpha": 0.526167978,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "level": {
+          "alpha": 0.526167978,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 0.526167978,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "t": 5,
+        "territory": {
+          "alpha": 0.526167978,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "welcome": {
+          "alpha": 0.526167978,
+          "progress": 1,
+          "yOffset": 0
+        }
+      },
+      {
+        "arms": {
+          "alpha": 0.000685232623,
+          "progress": 0,
+          "yOffset": 0
+        },
+        "centre": {
+          "alpha": 0.000685232623,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "danger": {
+          "alpha": 0.000685232623,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "level": {
+          "alpha": 0.000685232623,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 0.000685232623,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "t": 5.6,
+        "territory": {
+          "alpha": 0.000685232623,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "welcome": {
+          "alpha": 0.000685232623,
+          "progress": 1,
+          "yOffset": 0
+        }
+      }
+    ],
+    "total": 5.62
+  },
+  "17-filmstrip-minimal": {
+    "holdStart": 2.62,
+    "samples": [
+      {
+        "arms": {
+          "alpha": 0.142625,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 0.578125,
+          "progress": 0.578125,
+          "yOffset": 0
+        },
+        "t": 0.1
+      },
+      {
+        "arms": {
+          "alpha": 0.908875,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 0.984375,
+          "progress": 0.984375,
+          "yOffset": 0
+        },
+        "t": 0.3
+      },
+      {
+        "arms": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "t": 0.52
+      },
+      {
+        "arms": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "t": 1
+      },
+      {
+        "arms": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "t": 1.5
+      },
+      {
+        "arms": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 1,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "t": 2.62
+      },
+      {
+        "arms": {
+          "alpha": 0.456422129,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "name": {
+          "alpha": 0.456422129,
+          "progress": 1,
+          "yOffset": 0
+        },
+        "t": 3
+      }
+    ],
+    "total": 3.34
+  },
+  "18-settings-look": {
+    "rows": [
+      {
+        "key": null,
+        "kind": "caption",
+        "label": "Announcement"
+      },
+      {
+        "key": "mode",
+        "kind": "cycle",
+        "label": "Display mode"
+      },
+      {
+        "key": null,
+        "kind": "caption",
+        "label": "Size and position"
+      },
+      {
+        "key": "textSize",
+        "kind": "slider",
+        "label": "Text size"
+      },
+      {
+        "key": "scale",
+        "kind": "slider",
+        "label": "Overall scale"
+      },
+      {
+        "key": "posX",
+        "kind": "slider",
+        "label": "Horizontal position"
+      },
+      {
+        "key": "posY",
+        "kind": "slider",
+        "label": "Vertical position"
+      },
+      {
+        "key": "opacity",
+        "kind": "slider",
+        "label": "Opacity"
+      },
+      {
+        "key": null,
+        "kind": "caption",
+        "label": "Content"
+      },
+      {
+        "key": "showTerritory",
+        "kind": "toggle",
+        "label": "Territory line"
+      },
+      {
+        "key": "showLevels",
+        "kind": "toggle",
+        "label": "Level range"
+      },
+      {
+        "key": "showDanger",
+        "kind": "toggle",
+        "label": "Danger indicator"
+      },
+      {
+        "key": "showDecor",
+        "kind": "toggle",
+        "label": "Decorative elements"
+      },
+      {
+        "key": "showEmblem",
+        "kind": "toggle",
+        "label": "Emblem on the divider"
+      }
+    ],
+    "tab": 1,
+    "tooltip": {
+      "anchor": "ANCHOR_RIGHT",
+      "lines": [
+        {
+          "colour": [
+            1,
+            1,
+            1
+          ],
+          "text": "Text size",
+          "title": true
+        },
+        {
+          "colour": [
+            0.6,
+            0.6,
+            0.65
+          ],
+          "text": "Makes the lettering larger or smaller. Ornaments keep their size.",
+          "wrap": true
+        }
+      ],
+      "owner": 68
+    },
+    "window": [
+      124.0,
+      270.0,
+      644.0,
+      810.0
+    ]
+  },
+  "19-settings-timing": {
+    "rows": [
+      {
+        "key": null,
+        "kind": "caption",
+        "label": "When to announce"
+      },
+      {
+        "key": "frequency",
+        "kind": "cycle",
+        "label": "Announcement frequency"
+      },
+      {
+        "key": "subzones",
+        "kind": "toggle",
+        "label": "Subzone announcements"
+      },
+      {
+        "key": "cooldown",
+        "kind": "slider",
+        "label": "Cooldown"
+      },
+      {
+        "key": null,
+        "kind": "caption",
+        "label": "Timing"
+      },
+      {
+        "key": "duration",
+        "kind": "slider",
+        "label": "Duration"
+      },
+      {
+        "key": "fadeIn",
+        "kind": "slider",
+        "label": "Fade in"
+      },
+      {
+        "key": "fadeOut",
+        "kind": "slider",
+        "label": "Fade out"
+      },
+      {
+        "key": null,
+        "kind": "caption",
+        "label": "History"
+      },
+      {
+        "key": null,
+        "kind": "button",
+        "label": "Forget the zones this character has visited"
+      }
+    ],
+    "tab": 2,
+    "tooltip": {
+      "anchor": "ANCHOR_RIGHT",
+      "lines": [
+        {
+          "colour": [
+            1,
+            1,
+            1
+          ],
+          "text": "Announcement frequency",
+          "title": true
+        },
+        {
+          "colour": [
+            0.6,
+            0.6,
+            0.65
+          ],
+          "text": "Every visit: whenever you enter a different zone. First visit each session: once per zone until you log out or reload. First visit per character: once per zone, ever, for this character.",
+          "wrap": true
+        }
+      ],
+      "owner": 176
+    },
+    "window": [
+      124.0,
+      270.0,
+      644.0,
+      810.0
+    ]
+  },
+  "20-settings-behaviour": {
+    "rows": [
+      {
+        "key": null,
+        "kind": "caption",
+        "label": "Stay quiet"
+      },
+      {
+        "key": "suppressCombat",
+        "kind": "toggle",
+        "label": "In combat"
+      },
+      {
+        "key": "suppressRaid",
+        "kind": "toggle",
+        "label": "In raids"
+      },
+      {
+        "key": "suppressDungeon",
+        "kind": "toggle",
+        "label": "In dungeons"
+      },
+      {
+        "key": "suppressBattleground",
+        "kind": "toggle",
+        "label": "In battlegrounds"
+      },
+      {
+        "key": "suppressArena",
+        "kind": "toggle",
+        "label": "In arenas"
+      },
+      {
+        "key": null,
+        "kind": "caption",
+        "label": "The game's own zone text"
+      },
+      {
+        "key": "hideNativeZoneText",
+        "kind": "toggle",
+        "label": "Hide the game's own zone text"
+      },
+      {
+        "key": null,
+        "kind": "caption",
+        "label": "Reset"
+      },
+      {
+        "key": null,
+        "kind": "button",
+        "label": "Put every setting back to its default"
+      }
+    ],
+    "tab": 3,
+    "tooltip": {
+      "anchor": "ANCHOR_RIGHT",
+      "lines": [
+        {
+          "colour": [
+            1,
+            1,
+            1
+          ],
+          "text": "Hide the game's own zone text",
+          "title": true
+        },
+        {
+          "colour": [
+            0.6,
+            0.6,
+            0.65
+          ],
+          "text": "Hides Blizzard's zone name banner while Zoner is on, so you do not see two. The subzone line is hidden too when Zoner announces subzones or you enter a new zone. Everything comes back when Zoner is disabled.",
+          "wrap": true
+        }
+      ],
+      "owner": 314
+    },
+    "window": [
+      124.0,
+      270.0,
+      644.0,
+      810.0
+    ]
+  },
+  "22-replace-dip": {
+    "before": {
+      "alpha": 1,
+      "frameAlpha": 1,
+      "shown": true,
+      "text": "Elwynn Forest"
+    },
+    "samples": [
+      {
+        "alpha": 1,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0,
+        "text": "Elwynn Forest"
+      },
+      {
+        "alpha": 1,
+        "frameAlpha": 0.904508497,
+        "running": true,
+        "shown": true,
+        "t": 0.05,
+        "text": "Elwynn Forest"
+      },
+      {
+        "alpha": 1,
+        "frameAlpha": 0.654508497,
+        "running": true,
+        "shown": true,
+        "t": 0.1,
+        "text": "Elwynn Forest"
+      },
+      {
+        "alpha": 1,
+        "frameAlpha": 0.345491503,
+        "running": true,
+        "shown": true,
+        "t": 0.15,
+        "text": "Elwynn Forest"
+      },
+      {
+        "alpha": 1,
+        "frameAlpha": 0.0954915028,
+        "running": true,
+        "shown": true,
+        "t": 0.2,
+        "text": "Elwynn Forest"
+      },
+      {
+        "alpha": 0,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.25,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.176025391,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.3,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.330078125,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.35,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.463623047,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.4,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.578125,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.45,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.675048828,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.5,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.755859375,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.55,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.822021484,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.6,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.875,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.65,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.916259766,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.7,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.947265625,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.75,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.969482422,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.8,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.984375,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.85,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.993408203,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.9,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.998046875,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 0.95,
+        "text": "Westfall"
+      },
+      {
+        "alpha": 0.999755859,
+        "frameAlpha": 1,
+        "running": true,
+        "shown": true,
+        "t": 1,
+        "text": "Westfall"
+      }
+    ],
+    "swapAt": 0.25
+  },
+  "23-edge-cases": {
+    "faces-latin-1": {
+      "danger": "Cinzel-Regular.ttf",
+      "level": "Cinzel-Regular.ttf",
+      "name": "Cinzel-Bold.ttf",
+      "territory": "Cinzel-Regular.ttf",
+      "welcome": "IMFeENit28P.ttf"
+    },
+    "faces-latin-with-unlisted-glyph": {
+      "danger": "Cinzel-Regular.ttf",
+      "level": "Cinzel-Regular.ttf",
+      "name": "FRIZQT__.TTF",
+      "territory": "Cinzel-Regular.ttf",
+      "welcome": "IMFeENit28P.ttf"
+    },
+    "faces-ruRU": {
+      "danger": "FRIZQT__.TTF",
+      "level": "FRIZQT__.TTF",
+      "name": "FRIZQT__.TTF",
+      "territory": "FRIZQT__.TTF",
+      "welcome": "FRIZQT__.TTF"
+    },
+    "posY=-45": {
+      "bottomMargin": 12.591999999999985,
+      "topMargin": 760.03784,
+      "unit": "UI units, negative = off-screen"
+    },
+    "posY=22": {
+      "bottomMargin": 547.07904,
+      "topMargin": 225.55079999999998,
+      "unit": "UI units, negative = off-screen"
+    },
+    "posY=45": {
+      "bottomMargin": 761.31984,
+      "topMargin": 11.309999999999945,
+      "unit": "UI units, negative = off-screen"
+    }
+  },
+  "_meta": {
+    "backdrops": [
+      "snow",
+      "forest",
+      "sky",
+      "desert",
+      "city"
+    ],
+    "fonts_measured_by_pillow": [
+      "Cinzel-Bold.ttf",
+      "Cinzel-Regular.ttf",
+      "DejaVuSans.ttf",
+      "IMFeENit28P.ttf"
+    ]
+  },
+  "settings-vs-live-preview": [
+    {
+      "nameLeft": 652.162,
+      "overlapUnits": 0.0,
+      "screen": "1920x1080",
+      "windowRight": 644.0,
+      "zone": "Elwynn Forest"
+    },
+    {
+      "nameLeft": 364.800065,
+      "overlapUnits": 279.199935,
+      "screen": "1920x1080",
+      "windowRight": 644.0,
+      "zone": "Blackrock Mountain Foundry"
+    },
+    {
+      "nameLeft": 434.77453149999997,
+      "overlapUnits": 85.22546850000003,
+      "screen": "1280x720",
+      "windowRight": 520.0,
+      "zone": "Elwynn Forest"
+    },
+    {
+      "nameLeft": 243.2000435,
+      "overlapUnits": 276.7999565,
+      "screen": "1280x720",
+      "windowRight": 520.0,
+      "zone": "Blackrock Mountain Foundry"
+    },
+    {
+      "nameLeft": 869.5494685,
+      "overlapUnits": 0.0,
+      "screen": "2560x1440",
+      "windowRight": 772.0,
+      "zone": "Elwynn Forest"
+    },
+    {
+      "nameLeft": 486.400085,
+      "overlapUnits": 285.599915,
+      "screen": "2560x1440",
+      "windowRight": 772.0,
+      "zone": "Blackrock Mountain Foundry"
+    },
+    {
+      "case": "window opened at posX 0, then posX set to -30",
+      "coveredUnits": 520.0,
+      "nameLeft": 76.16199999999998,
+      "nameRight": 691.838,
+      "nameWidth": 615.676,
+      "screen": "1920x1080",
+      "windowLeft": 124.0,
+      "windowRight": 644.0,
+      "zone": "Elwynn Forest"
+    },
+    {
+      "case": "window reopened with posX -30",
+      "coveredUnits": 0.0,
+      "nameLeft": 76.16199999999998,
+      "nameRight": 691.838,
+      "nameWidth": 615.676,
+      "screen": "1920x1080",
+      "windowLeft": 1276.0,
+      "windowRight": 1796.0,
+      "zone": "Elwynn Forest"
+    }
+  ]
+}

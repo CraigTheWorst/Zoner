@@ -1,0 +1,12 @@
+reference/wow-ui-source/
+__pycache__/
+*.pyc
+luac.out
+*.out
+
+# Local development inputs that are not published (docs/DEVELOPMENT.md)
+/reference/
+/release/
+/tests/harness/widget_api.lua
+/WTF/
+*.log

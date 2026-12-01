@@ -1,0 +1,32 @@
+name: Zoner Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Lua tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y luajit lua5.1
+
+      - name: Syntax check and unit tests
+        run: bash tests/run_all.sh
+
+      - name: Build the install ZIP
+        run: python3 tools/package_release.py
+
+      - name: Check the ZIP layout
+        run: |
+          unzip -l release/Zoner-1.0.0.zip | grep -q " Zoner/Zoner.toc"
+          unzip -l release/Zoner-1.0.0.zip | grep -q " Zoner/Fonts/Cinzel-Bold.ttf"
